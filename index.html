@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cuestionario</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h1>CUESTIONARIO</h1>
+
+<form name="examen" onsubmit="return averiguarNota(this);">
+
+    <p>1. La estructura a=b?c:d; es...</p>
+    <label><input type="radio" name="respuesta1" value="mal"> Un bucle</label><br>
+    <label><input type="radio" name="respuesta1" value="mal"> Una operación aritmética</label><br>
+    <label><input type="radio" name="respuesta1" value="bien"> Una condición</label><br>
+
+    <p>2. El atributo <tt>window.status</tt> contiene:</p>
+    <label><input type="radio" name="respuesta2" value="bien"> El valor de la barra de Estado</label><br>
+    <label><input type="radio" name="respuesta2" value="mal"> El valor por defecto de la barra de estado</label><br>
+    <label><input type="radio" name="respuesta2" value="mal"> Ciertas características de la ventana</label><br>
+
+    <p>3. El evento <i>load</i> ocurre:</p>
+    <label><input type="radio" name="respuesta3" value="bien"> Cuando termina de cargarse una página</label><br>
+    <label><input type="radio" name="respuesta3" value="mal"> Cuando termina de cargarse un gráfico</label><br>
+    <label><input type="radio" name="respuesta3" value="mal"> Cuando empieza a cargarse una página</label><br>
+
+    <p>4. ¿Qué <i>array</i> contiene los gráficos de una página?</p>
+    <label><input type="radio" name="respuesta4" value="mal"> document.graphics</label><br>
+    <label><input type="radio" name="respuesta4" value="bien"> document.images</label><br>
+    <label><input type="radio" name="respuesta4" value="mal"> No hay ninguno</label><br>
+
+    <p>5. El método <tt>alert</tt> sirve para:</p>
+    <label><input type="radio" name="respuesta5" value="mal"> Hacer sonar un pitido</label><br>
+    <label><input type="radio" name="respuesta5" value="bien"> Lanzar una ventana con información</label><br>
+    <label><input type="radio" name="respuesta5" value="mal"> Avisar al navegador de un problema</label><br>
+
+    <!-- Nuevas preguntas -->
+
+    <p>6. ¿Cuál de los siguientes NO es un tipo de dato en JavaScript?</p>
+    <label><input type="radio" name="respuesta6" value="mal"> String</label><br>
+    <label><input type="radio" name="respuesta6" value="mal"> Boolean</label><br>
+    <label><input type="radio" name="respuesta6" value="bien"> Character</label><br>
+
+    <p>7. ¿Qué palabra clave se usa para declarar una constante?</p>
+    <label><input type="radio" name="respuesta7" value="mal"> var</label><br>
+    <label><input type="radio" name="respuesta7" value="mal"> let</label><br>
+    <label><input type="radio" name="respuesta7" value="bien"> const</label><br>
+
+    <p>8. ¿Qué devuelve typeof NaN?</p>
+    <label><input type="radio" name="respuesta8" value="bien"> "number"</label><br>
+    <label><input type="radio" name="respuesta8" value="mal"> "NaN"</label><br>
+    <label><input type="radio" name="respuesta8" value="mal"> "undefined"</label><br>
+
+    <p>9. ¿Qué método convierte un string a mayúsculas?</p>
+    <label><input type="radio" name="respuesta9" value="mal"> toUpper()</label><br>
+    <label><input type="radio" name="respuesta9" value="bien"> toUpperCase()</label><br>
+    <label><input type="radio" name="respuesta9" value="mal"> upperCase()</label><br>
+
+    <p>10. ¿Cuál es el símbolo del operador lógico AND?</p>
+    <label><input type="radio" name="respuesta10" value="mal"> |</label><br>
+    <label><input type="radio" name="respuesta10" value="bien"> &&</label><br>
+    <label><input type="radio" name="respuesta10" value="mal"> ||</label><br>
+
+    <div class="botones">
+        <input type="submit" value="Resultado">
+        <input type="button" value="Borrar" onclick="limpiarFormulario()">
+    </div>
+
+</form>
+
+</body>
+</html>
